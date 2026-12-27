@@ -25,16 +25,16 @@
     "view-report": "turbo run view-report"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.10.1",
-    "@playwright/test": "^1.52.0",
-    "@types/node": "^22.14.0",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
     "husky": "^9.1.7",
-    "prettier": "^3.5.3",
-    "prettier-plugin-astro": "^0.14.1",
-    "prettier-plugin-svelte": "^3.4.0",
-    "turbo": "^2.5.2",
-    "typescript": "5.7.3",
-    "uuid": "^11.1.0"
+    "prettier": "^3.10.3",
+    "prettier-plugin-astro": "^1.1.2",
+    "prettier-plugin-svelte": "^4.2.0",
+    "turbo": "^2.11.17",
+    "typescript": "7.1.2",
+    "uuid": "^14.0.3"
   },
   "packageManager": "pnpm@9.0.0",
   "engines": {
