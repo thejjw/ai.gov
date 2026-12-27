@@ -9,10 +9,10 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@astrojs/svelte": "^7.1.0",
+    "@astrojs/svelte": "^9.1.7",
     "@repo/style-tokens": "workspace:*",
-    "astro": "^5.7.10",
-    "svelte": "^5.33.14",
-    "typescript": "^5.8.3"
+    "astro": "^7.5.3",
+    "svelte": "^5.63.0",
+    "typescript": "^7.1.2"
   }
 }

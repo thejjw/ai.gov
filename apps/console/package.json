@@ -12,19 +12,19 @@
     "postinstall": "mkdir -p public && ln -sfn ../../../packages/ui/static/uswds public/uswds && ln -sfn ../../../packages/ui/assets public/assets"
   },
   "dependencies": {
-    "@astrojs/svelte": "^7.0.13",
+    "@astrojs/svelte": "^9.1.7",
     "@repo/ui": "workspace:*",
-    "astro": "^5.7.10",
-    "svelte": "^5.28.2"
+    "astro": "^7.5.3",
+    "svelte": "^5.63.0"
   },
   "devDependencies": {
-    "@csstools/postcss-global-data": "^3.0.0",
-    "astro-purgecss": "^5.2.2",
-    "postcss": "^8.5.4",
-    "postcss-custom-media": "^11.0.6",
-    "prettier-plugin-astro": "^0.14.1",
-    "purgecss": "^7.0.2",
-    "slugify": "^1.6.6",
-    "vitest": "^3.0.7"
+    "@csstools/postcss-global-data": "^4.0.0",
+    "astro-purgecss": "^7.0.3",
+    "postcss": "^8.5.35",
+    "postcss-custom-media": "^12.0.4",
+    "prettier-plugin-astro": "^1.1.2",
+    "purgecss": "^9.1.0",
+    "slugify": "^1.6.9",
+    "vitest": "^5.1.2"
   }
 }
