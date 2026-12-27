@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       
       - name: Setup project
         uses: ./.github/actions/setup
@@ -21,7 +21,7 @@ jobs:
         
       - name: Upload style token artifacts
         if: success()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: tokens-json
           path: |
@@ -43,7 +43,7 @@ jobs:
         
       - name: Comment artifact link on PR
         if: ${{ github.event_name == 'pull_request' }}
-        uses: actions/github-script@v6
+        uses: actions/github-script@v9
         with:
           script: |
             const artifactName = 'tokens-json'; // Name of the uploaded artifact
